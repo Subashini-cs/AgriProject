@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.3/font/bootstrap-icons.min.css">
+    <!--Google Fonts-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- End Bootstrap CSS -->
+
+</head>
+
+<style type="text/css">
+
+
+*{
+ margin: 0px;
+ padding: 0px;
+}
+body{
+ font-family: arial;
+}
+.main{
+
+ margin: 2%;
+}
+
+.card{
+     width: 20%;
+     display: inline-block;
+     box-shadow: 2px 2px 20px black;
+     border-radius: 5px; 
+     margin: 2%;
+     padding-bottom: 10px;
+    }
+
+.image img{
+  width: 100%;
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+  
+
+ 
+ }
+
+.title{
+ 
+  text-align: center;
+  padding: 10px;
+  
+ }
+
+h1{
+  font-size: 20px;
+ }
+
+.des{
+  padding: 3px;
+  text-align: center;
+  padding-top: 10px;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+button{
+  margin-top: 40px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding:10px;
+}
+button:hover{
+  background-color: black;
+  color: white;
+  transition: .5s;
+  cursor: pointer;
+}
+body {
+
+background: #fff !important;
+font-family: 'Poppins', sans-serif;
+}
+a {
+text-decoration: none;
+color: #1a1e21;
+padding:10px;
+}
+
+.section-title h2 {
+text-shadow: 1px 1px 2px #4444;
+}
+/*****************************
+    NavBar
+  ******************************/
+  header nav {
+    background: #fff;
+    box-shadow: 0px 0px 5px #4444;
+  }
+  header nav a.navbar-brand h2 {
+  
+    color: var(--bs-blue);
+  }
+
+  header nav a.navbar-brand h2:hover{
+    color: var(--bs-green);
+  }
+  header nav ul.action-menu .nav-item .nav-link {
+    margin: 0px 20px;
+    font-size: 18px;
+  }
+  .navbar-toggler {
+    outline: none!important;
+    outline-color: transparent!important;
+    padding: none!important;
+    border: none!important;
+    border-radius: none!important;
+    
+  }
+  
+  @media(max-width: 567px){
+    
+  }
+  
+
+</style>
+<body>
+   <header>
+         
+      <!--Navbar Start-->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+          <div class="container">
+              <a class="navbar-brand" href="index.html">
+                  <h2 class="fw-bold  mb-2 mb-lg-0 mb-sm-0">GreenTech</h2>
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                  aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="bi bi-list"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                      <a class="nav-link" href="index.html">Home</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="about.html">About</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="feature.html">Feature</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="connect.html">Connect</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link  active" aria-current="page" href="gallery.html">Gallery</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="contact.html">Contact us</a>
+                  </li>
+              </ul>
+                  <ul class="navbar-nav mb-2 mb-lg-0 action-menu">
+                      <li class="nav-item">
+                          <a class="nav-link " href="login.html">
+                              <i class="bi bi-person "></i>
+                          </a>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </nav>
+      <!--Navbar End-->
+  </header>
+  <!--Header End-->
+
+
+<div class="main">
+
+ <!--cards -->
+
+
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://www.thespruce.com/thmb/S9QcicSHxYKNsI0fdfXgwbBSIP8=/5750x3827/filters:no_upscale():max_bytes(150000):strip_icc()/growing-tomatoes-1403296-01-e87fc6443b55423890448cabb12efeba.jpg" height="200px">
+</div>
+<div class="title">
+ <h1>Tomato Farming</h1>
+</div>
+<div class="des">
+ <p>How to Grow Tomatoes - Tomato Farming | Tomato Cultivation and tips to earn</p>
+ <a href="https://www.youtube.com/watch?v=FSFBPtRO4HU" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://www.agrifarming.in/wp-content/uploads/2020/12/coconuts-3961022_1920.jpg" height="200px">
+</div>
+<div class="title">
+ <h1>Coconut Farming</h1>
+</div>
+<div class="des">
+ <p>How to get more Yield from Coconut Tree | How to get rid of all Coconut Tree Diseases...!</p>
+ <a href="https://www.youtube.com/watch?v=lc6TTFUTFNw" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://www.agrifarming.in/wp-content/uploads/2015/08/Safforn-Farming.jpg" height="200px">
+</div>
+<div class="title">
+ <h1>Saffron Farming</h1>
+</div>
+<div class="des">
+ <p>Saffron Farming | Grow saffron indoor anywhere without soil and Water | Earn more profit..!</p>
+ <a href="https://www.youtube.com/watch?v=vnhg_zT7OiM" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://i.pinimg.com/originals/54/9f/d1/549fd17e743c8e5cf077e4566a6b7464.jpg" height="200px">
+</div>
+<div class="title">
+ <h1>Fish and Poultry Farming</h1>
+</div>
+<div class="des">
+ <p>Integrated Fish and Poultry Farming | Do Integrated Farming and earn more..!</p>
+ <a href="https://www.youtube.com/watch?v=6PDdRhSZlNM" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+<div class="card">
+
+<div class="image">
+   <img src="https://th.bing.com/th/id/OIP.XAFe6H4Tesa7MKkne-L8QwAAAA?rs=1&pid=ImgDetMain" height="200px">
+</div>
+<div class="title">
+ <h1>Modern Farming</h1>
+</div>
+<div class="des">
+ <p>Integrated Goat, Chicken and Fish Farming | Modern Farm Design with more profit | Earn more..!</p>
+ <a href="https://www.youtube.com/watch?v=8-0qlqp_2Z0" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+<div class="card">
+
+<div class="image">
+   <img src="https://beewellhoneyfarm.com/wp-content/uploads/2018/08/beekeeping-tips-for-september.jpg" height="200px">
+</div>
+<div class="title">
+ <h1>Honey bee Farming</h1>
+</div>
+<div class="des">
+ <p>Honey Bee Farming | Beekeeping Techniques for Apiculture Success | Beekeeping Guide</p>
+ <a href="https://www.youtube.com/watch?v=dzf2a0mcCvE" class="btn btn-primary">view</a>
+
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://www.barry-callebaut.com/sites/default/files/styles/full_screen/public/2020-08/Cocoa%20farmer%20Ghana%20%281%29_0.jpg?itok=kq4073JI" height="200px">
+</div>
+<div class="title">
+ <h1>Cocoa Farming</h1>
+</div>
+<div class="des">
+ <p>The Ultimate Guide to COCOA FARMING | Integrating with Other Crops for Improved Income!</p>
+ <a href="https://www.youtube.com/watch?v=90f934fokT4" class="btn btn-primary">view</a>
+</div>
+</div>
+<!--cards -->
+
+
+<div class="card">
+
+<div class="image">
+   <img src="https://th.bing.com/th/id/OIP.vMM-SQAV9Y1GaVBICHRX8AHaEK?rs=1&pid=ImgDetMain" height="200px">
+</div>
+<div class="title">
+ <h1>Greenhouse Farming</h1>
+</div>
+<div class="des">
+ <p>Polyhouse Farming / Greenhouse Farming | Protected Cultivation | Modern Agriculture Technology</p>
+ <a href="https://www.youtube.com/watch?v=a_WCn1xNzik" class="btn btn-primary">view</a>
+</div>
+</div>
+</div>
+<!-- Option 1: Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+   integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+   crossorigin="anonymous"></script>
+
+</body>
+</html>
